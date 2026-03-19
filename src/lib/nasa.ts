@@ -34,7 +34,7 @@ export async function getMarsPhotos() {
 }
 
 export async function getISSPosition(): Promise<import("./types").ISSPosition> {
-  const res = await fetch("http://api.open-notify.org/iss-now.json", { cache: "no-store" });
+  const res = await fetch("https://api.open-notify.org/iss-now.json", { cache: "no-store" });
   if (!res.ok) throw new Error("ISS API error");
   const data = await res.json();
   return {

@@ -23,9 +23,6 @@ export function ISSTracker() {
     return () => clearInterval(id);
   }, []);
 
-  // Simple ASCII-style world map indicator
-  const mapWidth = 360;
-  const mapHeight = 180;
   const x = pos ? ((pos.longitude + 180) / 360) * 100 : 50;
   const y = pos ? ((90 - pos.latitude) / 180) * 100 : 50;
 
